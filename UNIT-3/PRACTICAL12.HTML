@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 12 – JS Conditional & Loops</title>
+</head>
+<body>
+
+<script>
+// ----- CONDITIONAL STATEMENTS -----
+let number = 10;
+
+console.log("=== CONDITIONAL STATEMENTS ===");
+
+if (number > 0) {
+    console.log(number + " is positive.");
+} 
+else if (number < 0) {
+    console.log(number + " is negative.");
+}
+else {
+    console.log("The number is zero.");
+}
+
+// ----- FOR LOOP -----
+console.log("\n=== FOR LOOP (1 to 5) ===");
+for (let i = 1; i <= 5; i++) {
+    console.log("For loop count: " + i);
+}
+
+// ----- WHILE LOOP -----
+console.log("\n=== WHILE LOOP (1 to 5) ===");
+let w = 1;
+while (w <= 5) {
+    console.log("While loop count: " + w);
+    w++;
+}
+
+// ----- DO WHILE LOOP -----
+console.log("\n=== DO WHILE LOOP (1 to 5) ===");
+let d = 1;
+do {
+    console.log("Do...While count: " + d);
+    d++;
+} while (d <= 5);
+
+</script>
+
+</body>
+</html>
